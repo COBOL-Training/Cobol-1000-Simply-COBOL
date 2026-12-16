@@ -2,6 +2,8 @@
 
 ![Generational Programming](https://github.com/COBOL-Training/Cobol-1000-Simply-COBOL/blob/main/_graphics/GenProg.png)
 
+👑Now available on [Manning liveVideo](https://www.manning.com/livevideo/simply-cobol) the COBOL research community is also on the [Soft9000 Repo](https://github.com/soft9000/COBOL).
+
 💥Updated to cover how to use A.I, discover how to create applications on your computer using GnuCobol - COBOL's most free &amp; portable programming standard!
 
 ### COBOL Opportunities
